@@ -9,4 +9,4 @@ Screenshot of a 3-audio-input-devices-setup.
 
 Demonstration of compiling (, installing) and using 'p2jaudio'.
 Also includes making a 3-audio-input-devices-setup.
-[![p2jaudio tutorial](http://img.youtube.com/vi/QtZEDKotIY8/0.jpg)](http://www.youtube.com/watch?v=QtZEDKotIY8)
+[![p2jaudio tutorial](http://img.youtube.com/vi/QtZEDKotIY8/1.jpg)](http://www.youtube.com/watch?v=QtZEDKotIY8)
